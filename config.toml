@@ -1,0 +1,5 @@
+baseURL = "http://example.com/"
+title = "My New Hugo Site"
+description = "A brief description of my site."
+languageCode = "en-us"
+theme = "your-theme-name"
